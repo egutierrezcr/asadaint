@@ -1,0 +1,40 @@
+<svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="760" height="380" rx="14" fill="#f5f9fc"/>
+  <rect x="0" y="0" width="760" height="380" rx="14" fill="none" stroke="#d6e3ee" stroke-width="1"/>
+
+  <text x="32" y="44" font-size="22" font-weight="600" fill="#13314b">ASADA Inteligente</text>
+  <text x="32" y="68" font-size="14" fill="#4a6b85">The procedure, digital end to end.</text>
+
+  <text x="32" y="104" font-size="13" font-weight="600" fill="#2c6b8f">CASE FLOW</text>
+  <g font-size="12.5" fill="#13314b">
+    <rect x="32"  y="116" width="120" height="44" rx="9" fill="#ffffff" stroke="#2b8abf" stroke-width="1.5"/>
+    <text x="92"  y="143" text-anchor="middle">Intake</text>
+    <rect x="170" y="116" width="120" height="44" rx="9" fill="#ffffff" stroke="#2b8abf" stroke-width="1.5"/>
+    <text x="230" y="143" text-anchor="middle">AI review</text>
+    <rect x="308" y="116" width="120" height="44" rx="9" fill="#ffffff" stroke="#2b8abf" stroke-width="1.5"/>
+    <text x="368" y="143" text-anchor="middle">Board (quorum)</text>
+    <rect x="446" y="116" width="120" height="44" rx="9" fill="#ffffff" stroke="#2b8abf" stroke-width="1.5"/>
+    <text x="506" y="143" text-anchor="middle">Resolution</text>
+    <rect x="584" y="116" width="120" height="44" rx="9" fill="#ffffff" stroke="#2b8abf" stroke-width="1.5"/>
+    <text x="644" y="143" text-anchor="middle">Closure</text>
+  </g>
+  <g stroke="#9fc3da" stroke-width="2" fill="none">
+    <path d="M152 138 L170 138" marker-end="url(#a)"/>
+    <path d="M290 138 L308 138" marker-end="url(#a)"/>
+    <path d="M428 138 L446 138" marker-end="url(#a)"/>
+    <path d="M566 138 L584 138" marker-end="url(#a)"/>
+  </g>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#9fc3da"/></marker></defs>
+
+  <g>
+    <rect x="32" y="200" width="696" height="54" rx="11" fill="#eaf4fb" stroke="#bcdcef" stroke-width="1.5"/>
+    <text x="48" y="224" font-size="14" font-weight="600" fill="#13314b">Interface</text>
+    <text x="48" y="243" font-size="12.5" fill="#4a6b85">intake · review · deliberation · resolution · issuance</text>
+
+    <rect x="32" y="266" width="696" height="54" rx="11" fill="#fbf3e6" stroke="#ecdcc0" stroke-width="1.5"/>
+    <text x="48" y="290" font-size="14" font-weight="600" fill="#13314b">Procedure configuration (data)</text>
+    <text x="48" y="309" font-size="12.5" fill="#7a6233">states · stages · quorum · decision rules · deadlines</text>
+  </g>
+
+  <text x="32" y="352" font-size="13" font-weight="600" fill="#2c6b8f">Adaptable without reprogramming: changing the procedure means changing its configuration.</text>
+</svg>
